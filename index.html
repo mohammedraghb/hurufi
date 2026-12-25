@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+        />
+        <title>حروفي</title>
+        <meta name="description" content="حروفي: حروف عربي وإنجليزي للأطفال من ٤ لـ ٧ سنين. دوس على الحرف تسمع اسمه، وتشوف كلمة تبدأ بيه، وتكتبه بإصبعك." />
+        <link rel="manifest" href="./manifest.webmanifest" />
+        <meta name="theme-color" content="#0E3A34" />
+        <meta name="color-scheme" content="light" />
+        <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+        <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-title" content="حروفي" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <style>
+            html,
+            body {
+                margin: 0;
+                background: #fbf7ee;
+            }
+        </style>
+        <link rel="stylesheet" href="./main.css" />
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="module" src="./main.js"></script>
+        <script>
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function () {
+                    navigator.serviceWorker.register('./sw.js').catch(function () {});
+                });
+            }
+        </script>
+    </body>
+</html>
