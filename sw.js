@@ -1,12 +1,13 @@
-/* حروفي — offline shell. Everything the app needs is in the bundle, so the
-   cache is small and the app opens with no network after the first visit. */
-const CACHE = 'hurufi-v1';
+/* حروفي — offline shell. The app code is small; the sound clips live in
+   audio.pack and are fetched after the first paint. */
+const CACHE = 'hurufi-v2';
 const ASSETS = [
     './',
     './index.html',
-    './manifest.webmanifest',
-    './main.js',
-    './main.css',
+    './manifest.webmanifest?v=2',
+    './main.js?v=2',
+    './main.css?v=2',
+    './audio.pack',
     './icon-192.png',
     './icon-512.png',
     './icon-512-maskable.png',
