@@ -1,12 +1,12 @@
 /* حروفي — offline shell. The app code is small; the sound clips live in
    audio.pack and are fetched after the first paint. */
-const CACHE = 'hurufi-v2';
+const CACHE = 'hurufi-v3';
 const ASSETS = [
     './',
     './index.html',
-    './manifest.webmanifest?v=2',
-    './main.js?v=2',
-    './main.css?v=2',
+    './manifest.webmanifest?v=3',
+    './main.js?v=3',
+    './main.css?v=3',
     './audio.pack',
     './icon-192.png',
     './icon-512.png',
